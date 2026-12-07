@@ -1,8 +1,8 @@
 # by_num.md
 
-Greek (Byzantine) numerals, Greek letter $gl$ with corresponding number $n$.
+Greek (Byzantine) numerals, Greek letter $Gl$ with corresponding number $n$.
 ~~~
-gl   n
+Gl   n
 
 α    1
 ι    10
@@ -29,9 +29,9 @@ gl   n
 φ    500
 ,ε   5000
 
-ς    6   (s)
-ξ    60  (x)
-χ    600 (kh)
+ς    6   (s)¹
+ξ    60  (x)¹
+χ    600 (kh)¹
 ,ς   6000
 
 ζ    7
@@ -49,3 +49,4 @@ q    90
 T    900
 ,θ   9000
 ~~~
+¹) Note particularly here: “kh xs” is 600 and 60 6.
