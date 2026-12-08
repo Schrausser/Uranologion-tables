@@ -2,7 +2,7 @@
 
 ## *Le Système du Monde, selon Ptolomée*
 
-De Vallemont ( [1707](https://www.digitale-sammlungen.de/de/view/bsb10061168?page=5), p. 51-54).
+De Vallemont ([1707](https://www.digitale-sammlungen.de/de/view/bsb10061168?page=5), p. 51-54).
 
 1. La *Terre* est placée au centre du Monde, où elle est absolument immobile.
 
