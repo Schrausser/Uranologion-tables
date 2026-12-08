@@ -49,4 +49,10 @@ q    90
 T    900
 ,θ   9000
 ~~~
-¹) Note particularly here: “kh xs” is 600 and 60 6.
+¹) Note particularly here: “kh xs” is 600 and 60 6, c.f. Jiménez de Cisneros ([1517](https://doi.org/10.3931/e-rara-46695), fol. MMv, *Apocalypsis* 13:18).
+
+<br>
+
+## Reference 
+
+Jiménez de Cisneros, F. (1517). *Biblia Polyglotta Complutensis.* Complutum: Arnaldo Guillén de Brocar. [https://doi.org/10.3931/e-rara-46695](https://doi.org/10.3931/e-rara-46695)
