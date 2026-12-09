@@ -150,7 +150,7 @@ Dies bedingt durch die Weltrotation, sowie durch die Geschwindigkeit des eigenen
 [^1]: Greek: "Περί μεταρσίων", "Peri metarsion".  
 [^2]: Greek: "ύδά", "yda".  
 [^3]: Greek: "γής", "ghis".  
-[^4]: possibly a synonym for "chais", dat. or abl. pl.; "from formless/shapeless primordial matters".  
+[^4]: possibly a synonym for "chais", dat. or abl. pl.; "from formless/shapeless primordial matters", or „κίνησις“ „kínēsis“, movement, motion or stirring.  
 [^5]: Greek: "δρόσος", "drosos".  
 [^6]: c.f. "nives", nom., acc. or voc. pl.; "snows".  
 [^7]: hurricane, "ϲχνεϕίας".  
